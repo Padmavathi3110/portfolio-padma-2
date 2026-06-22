@@ -1,0 +1,25 @@
+body {
+  font-family: "Space Grotesk", sans-serif;
+  background-color: #000;
+  color: #e5e7eb;
+}
+
+.font-heading {
+  font-family: "Syne", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Scroll Animations */
+.fade-in {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Padmavathi Senthilkumar | Professional Portfolio</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="/style.css">
+  
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            heading: ['"Syne"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Libraries for ZIP Generation -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/FileSaver.js/2.0.5/FileSaver.min.js"></script>
+</head>
+<body class="min-h-screen bg-black text-gray-200 selection:bg-white selection:text-black">
+  
+  <!-- Navigation -->
+  <nav class="fixed w-full top-0 z-40 bg-black/80 backdrop-blur-md border-b border-gray-900 px-6 py-5 flex justify-between items-center">
+    <div class="font-heading font-bold text-xl tracking-widest text-white">PADMAVATHI S</div>
+    <div class="flex gap-8">
+      <a href="#about" class="text-sm font-medium hover:text-white transition-colors tracking-widest uppercase">About</a>
+      <a href="#projects" class="text-sm font-medium hover:text-white transition-colors tracking-widest uppercase">Projects</a>
+      <a href="#contact" class="text-sm font-medium hover:text-white transition-colors tracking-widest uppercase">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="relative min-h-screen flex flex-col justify-center px-6 pt-24 pb-12">
+    <div class="max-w-6xl mx-auto w-full relative z-10">
+      <div class="fade-in">
+        <div class="flex items-center gap-4 mb-6">
+          <svg class="w-5 h-5 text-gray-500" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <p class="text-gray-400 uppercase tracking-[0.2em] text-sm">Full Stack Web Projects</p>
+        </div>
+        <h1 class="font-heading text-5xl md:text-7xl lg:text-8xl font-bold leading-none tracking-tighter text-white mb-8">
+          PADMAVATHI
+        </h1>
+        <p class="max-w-2xl text-gray-400 text-lg md:text-xl leading-relaxed mb-12">
+          I build clean, fully responsive web applications from the backend logic to the frontend interface. I enjoy turning unique ideas into polished, functional digital realities.
+        </p>
+        <a href="#projects" class="inline-flex items-center gap-3 bg-white text-black px-8 py-4 rounded-full font-bold hover:bg-gray-200 transition-colors">
+          Explore My Work
+          <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-32 px-6 border-t border-gray-900">
+    <div class="max-w-6xl mx-auto">
+      <div class="flex items-center gap-4 mb-16 fade-in">
+        <svg class="w-8 h-8 text-white" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></svg>
+        <h2 class="font-heading text-4xl md:text-6xl font-bold text-white tracking-tighter">Selected Works</h2>
+      </div>
+
+      <div class="flex flex-col gap-24">
+        
+        <!-- Project 1 -->
+        <div class="group fade-in flex flex-col md:flex-row gap-10 items-center">
+          <div class="w-full md:w-1/2 relative overflow-hidden rounded-xl bg-gray-900 aspect-video">
+            <div class="absolute inset-0 bg-black/40 group-hover:bg-transparent transition-all duration-500 z-10"></div>
+            <img src="https://images.pexels.com/photos/5864350/pexels-photo-5864350.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="Book Recommendation Website" class="w-full h-full object-cover scale-105 group-hover:scale-100 transition-transform duration-700" />
+          </div>
+          <div class="w-full md:w-1/2 flex flex-col">
+            <span class="text-gray-500 uppercase tracking-[0.2em] text-sm font-bold mb-4">HTML5, CSS3, JavaScript, API</span>
+            <h3 class="font-heading text-4xl font-bold mb-6 text-white tracking-tight">Book Recommendation Website</h3>
+            <p class="text-gray-400 text-lg mb-8 leading-relaxed">A web application that helps users discover and explore books based on their interests and reading preferences.</p>
+            <div class="flex flex-wrap gap-4">
+              <a href="https://padmavathi3110.github.io/book_library_website/" class="flex items-center gap-2 bg-gray-900 text-white hover:bg-white hover:text-black px-6 py-3 rounded-full transition-colors text-sm font-medium">
+                <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg> Live Demo
+              </a>
+              <a href="https://github.com/padmavathi-s/book-recommendation" class="flex items-center gap-2 bg-transparent border border-gray-700 hover:border-white px-6 py-3 rounded-full transition-colors text-sm font-medium">
+                <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg> View Code
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="group fade-in flex flex-col md:flex-row gap-10 items-center">
+          <div class="w-full md:w-1/2 relative overflow-hidden rounded-xl bg-gray-900 aspect-video">
+            <div class="absolute inset-0 bg-black/40 group-hover:bg-transparent transition-all duration-500 z-10"></div>
+            <img src="https://images.pexels.com/photos/30547584/pexels-photo-30547584.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="AI Tools Directory" class="w-full h-full object-cover scale-105 group-hover:scale-100 transition-transform duration-700" />
+          </div>
+          <div class="w-full md:w-1/2 flex flex-col">
+            <span class="text-gray-500 uppercase tracking-[0.2em] text-sm font-bold mb-4">HTML5, Tailwind CSS, JavaScript</span>
+            <h3 class="font-heading text-4xl font-bold mb-6 text-white tracking-tight">AI Tools Directory</h3>
+            <p class="text-gray-400 text-lg mb-8 leading-relaxed">A directory website that lists useful AI tools with categories, descriptions, and search functionality.</p>
+            <div class="flex flex-wrap gap-4">
+              <a href="https://padmavathi3110.github.io/modern-ai-1/" class="flex items-center gap-2 bg-gray-900 text-white hover:bg-white hover:text-black px-6 py-3 rounded-full transition-colors text-sm font-medium">
+                <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg> Live Demo
+              </a>
+              <a href="https://github.com/padmavathi-s/ai-tools-directory" class="flex items-center gap-2 bg-transparent border border-gray-700 hover:border-white px-6 py-3 rounded-full transition-colors text-sm font-medium">
+                <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg> View Code
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="group fade-in flex flex-col md:flex-row gap-10 items-center">
+          <div class="w-full md:w-1/2 relative overflow-hidden rounded-xl bg-gray-900 aspect-video">
+            <div class="absolute inset-0 bg-black/40 group-hover:bg-transparent transition-all duration-500 z-10"></div>
+            <img src="https://images.pexels.com/photos/6235111/pexels-photo-6235111.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="Paw Care Website" class="w-full h-full object-cover scale-105 group-hover:scale-100 transition-transform duration-700" />
+          </div>
+          <div class="w-full md:w-1/2 flex flex-col">
+            <span class="text-gray-500 uppercase tracking-[0.2em] text-sm font-bold mb-4">HTML5, CSS3, JavaScript</span>
+            <h3 class="font-heading text-4xl font-bold mb-6 text-white tracking-tight">Paw Care Website</h3>
+            <p class="text-gray-400 text-lg mb-8 leading-relaxed">A pet care website that provides information, services, and resources for pet owners.</p>
+            <div class="flex flex-wrap gap-4">
+              <a href="https://padmavathi3110.github.io/paw-care-web/" class="flex items-center gap-2 bg-gray-900 text-white hover:bg-white hover:text-black px-6 py-3 rounded-full transition-colors text-sm font-medium">
+                <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg> Live Demo
+              </a>
+              <a href="https://github.com/padmavathi-s/paw-care" class="flex items-center gap-2 bg-transparent border border-gray-700 hover:border-white px-6 py-3 rounded-full transition-colors text-sm font-medium">
+                <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg> View Code
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-32 px-6 border-t border-gray-900 bg-gray-950/30">
+    <div class="max-w-4xl mx-auto text-center">
+      <svg class="w-10 h-10 text-white mx-auto mb-8 fade-in" xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      <h2 class="font-heading text-4xl md:text-6xl font-bold text-white tracking-tighter mb-8 fade-in">Get To Know Me</h2>
+      <p class="text-gray-400 text-xl leading-relaxed mb-8 fade-in">
+        Dedicated to developing modern, user-friendly applications that solve real-world problems.
+      </p>
+      <div class="text-gray-400 text-lg leading-relaxed text-left space-y-6 bg-black p-8 md:p-12 rounded-2xl border border-gray-900 fade-in">
+        <p>
+          "Great web development is about finding the perfect balance between beautiful interface design and robust, efficient underlying logic."
+        </p>
+        <p>
+          Hello! I am <strong class="text-white font-bold">PADMAVATHI S</strong>, a passionate and dedicated developer. I specialize in building complete web applications starting from clean structures to modern, responsive front-end user interfaces.
+        </p>
+        <p>
+          I pride myself on writing well-structured, beginner-friendly, and highly maintainable code. Whether I am architecting a book recommendation algorithm, compiling an AI tools dashboard, or designing a friendly user interface for pet owners, I approach every project with an uncompromising dedication to quality and user satisfaction.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer / Contact -->
+  <footer id="contact" class="py-24 px-6 border-t border-gray-900 text-center relative">
+    <div class="max-w-3xl mx-auto flex flex-col items-center">
+      <h2 class="font-heading text-5xl md:text-7xl font-bold text-white tracking-tighter mb-8 fade-in">Get In Touch</h2>
+      <p class="text-gray-400 text-lg mb-10 fade-in">
+        Have a brilliant project in mind or looking for a talented Full Stack Developer? Reach out directly through my professional channels.
+      </p>
+      
+      <div class="flex flex-col sm:flex-row gap-6 mb-16 fade-in">
+        <a href="mailto:padmavathisenthil31@gmail.com" class="inline-flex items-center justify-center gap-3 bg-white text-black px-8 py-4 rounded-full font-bold hover:bg-gray-300 transition-colors text-lg">
+          <svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          Email Me
+        </a>
+        <a href="https://linkedin.com/in/padmavathi-senthilkumar" target="_blank" rel="noreferrer" class="inline-flex items-center justify-center gap-3 bg-transparent border border-gray-700 text-white px-8 py-4 rounded-full font-bold hover:border-white transition-colors text-lg">
+          LinkedIn
+        </a>
+        <a href="https://github.com/padmavathi3110" target="_blank" rel="noreferrer" class="inline-flex items-center justify-center gap-3 bg-transparent border border-gray-700 text-white px-8 py-4 rounded-full font-bold hover:border-white transition-colors text-lg">
+          GitHub
+        </a>
+      </div>
+    </div>
+    <p class="mt-12 text-gray-600 text-sm tracking-widest uppercase fade-in">© <span id="year"></span> Padmavathi Senthilkumar. All rights reserved.</p>
+  </footer>
+
+  <!-- Floating Download ZIP Button -->
+  <button id="download-zip" class="fixed bottom-6 right-6 bg-blue-600 text-white px-6 py-4 rounded-full font-bold shadow-2xl hover:bg-blue-500 transition-all z-50 flex items-center gap-3 hover:scale-105 border border-blue-400/30">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+    Download ZIP Package
+  </button>
+
+  <!-- Custom JavaScript -->
+  <script src="/script.js"></script>
+</body>
+</html>
